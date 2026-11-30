@@ -42,3 +42,4 @@ skills/ai-agent-platforms/foreman	the-robot-lives-skills/foreman	private	main	d8
 skills/ai-agent-platforms/npl-author	the-robot-lives-skills/npl-author	private	main	f34ec5e6a866faff3711c0daef2aa5679454bf06
 skills/ai-agent-platforms/persona-session	the-robot-lives-skills/persona-session	private	main	a914104020bf629e9d8ac710a37fcda1d390175c
 skills/ai-agent-platforms/prompt-engineer	the-robot-lives-skills/prompt-engineer	private	main	761258bbf30b25cbabbb3d7dd4e3b800cec811b0
+skills/infrastructure-systems/pubsub-monitor	the-robot-lives-skills/pubsub-monitor	private	main	38bfe917e32ce8462be1c516280db5c03ce01266
